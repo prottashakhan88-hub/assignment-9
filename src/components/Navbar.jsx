@@ -1,4 +1,5 @@
 import React from 'react';
+import { FaCircleUser } from 'react-icons/fa6';
 import { Link, NavLink } from 'react-router';
 
 const Navbar = () => {
@@ -56,10 +57,10 @@ const Navbar = () => {
         </ul>
       </div>
       <div className='navbar-end '>
-        <NavLink to='/' className='btn bg-green-600 font-bold text-xl'>
-          Login
+        <NavLink to='/auth/login' className='btn bg-green-600 font-bold text-xl'>
+         <FaCircleUser /> Login
         </NavLink>
-        <NavLink to='/' className='btn bg-blue-600 font-bold text-xl'>
+        <NavLink to='/auth/Register' className='btn bg-blue-600 font-bold text-xl'>
           Register
         </NavLink>
       </div>

@@ -6,6 +6,8 @@ import PlantDetails from "../Pages/PlantDetails";
 import Login from "../Pages/Login";
 import Signup from "../Pages/Signup";
 import Plants from "../Pages/Plants";
+import Registre from "../Pages/Register";
+import AuthLayout from "../Layouts/AuthLayout";
 
 const router = createBrowserRouter([
   {
@@ -45,6 +47,20 @@ const router = createBrowserRouter([
     ]
   
   },
+  {
+    path: "/auth",
+    element: <AuthLayout/>,
+    children:[
+      {
+        path: "/auth/login",
+        element: <Login/>
+      },
+      {
+        path: "/auth/Register",
+        element: <Registre/>
+      },
+    ]
+  }
   
  
  
