@@ -1,0 +1,74 @@
+[
+  {
+    "plantId": 1,
+    "plantName": "Snake Plant",
+    "category": "Air Purifier",
+    "price": 18,
+    "rating": 4.8,
+    "availableStock": 10,
+    "careLevel": "Easy",
+    "description": "A hardy plant that purifies indoor air and thrives in low light.",
+    "image": "https://i.postimg.cc/9QYc7mTS/snake-plant.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 2,
+    "plantName": "Peace Lily",
+    "category": "Flowering Plant",
+    "price": 22,
+    "rating": 4.6,
+    "availableStock": 8,
+    "careLevel": "Medium",
+    "description": "Elegant white flowers and glossy leaves that help remove indoor toxins.",
+    "image": "https://i.postimg.cc/d0dCxvFh/peace-lily.png",
+    "providerName": "Leaf & Bloom Co."
+  },
+  {
+    "plantId": 3,
+    "plantName": "Pothos",
+    "category": "Vine",
+    "price": 15,
+    "rating": 4.9,
+    "availableStock": 15,
+    "careLevel": "Easy",
+    "description": "Fast-growing trailing vine that’s perfect for hanging pots and beginners.",
+    "image": "https://i.postimg.cc/28XMMwTt/pothos.png",
+    "providerName": "Evergreen Market"
+  },
+  {
+    "plantId": 4,
+    "plantName": "Monstera Deliciosa",
+    "category": "Tropical",
+    "price": 30,
+    "rating": 4.7,
+    "availableStock": 5,
+    "careLevel": "Medium",
+    "description": "Known for its large split leaves and tropical vibe; a popular home decor plant.",
+    "image": "https://i.postimg.cc/gJrG2R1n/monstera.png",
+    "providerName": "Jungle Roots"
+  },
+  {
+    "plantId": 5,
+    "plantName": "ZZ Plant",
+    "category": "Low Light",
+    "price": 25,
+    "rating": 4.9,
+    "availableStock": 7,
+    "careLevel": "Easy",
+    "description": "Tolerates low light and drought; ideal for offices and minimal care environments.",
+    "image": "https://i.postimg.cc/X7QdCJQM/zz-plant.png",
+    "providerName": "UrbanGreen Studio"
+  },
+  {
+    "plantId": 6,
+    "plantName": "Aloe Vera",
+    "category": "Succulent",
+    "price": 12,
+    "rating": 4.5,
+    "availableStock": 12,
+    "careLevel": "Easy",
+    "description": "A soothing succulent known for its medicinal gel and easy care requirements.",
+    "image": "https://i.postimg.cc/PqgbcQzP/aloe-vera.png",
+    "providerName": "Green Haven Nursery"
+  }
+]
