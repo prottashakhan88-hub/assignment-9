@@ -1,11 +1,14 @@
 import React from 'react';
 import { FaCircleUser } from 'react-icons/fa6';
 import { Link, NavLink } from 'react-router';
+import { AuthContext } from '../Provider/AuthProvider';
 
 const Navbar = () => {
+  // const {user} = use (AuthContext)
     return (
          <div className='navbar bg-base-100 shadow-sm'>
       <div className='navbar-start'>
+        {/* {user && user.email} */}
         <div className='dropdown'>
           <div tabIndex={0} role='button' className='btn btn-ghost lg:hidden'>
             <svg
@@ -57,8 +60,9 @@ const Navbar = () => {
         </ul>
       </div>
       <div className='navbar-end '>
+        <FaCircleUser />
         <NavLink to='/auth/login' className='btn bg-green-600 font-bold text-xl'>
-         <FaCircleUser /> Login
+          Login
         </NavLink>
         <NavLink to='/auth/Register' className='btn bg-blue-600 font-bold text-xl'>
           Register

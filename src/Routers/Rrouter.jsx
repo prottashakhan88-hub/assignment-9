@@ -13,6 +13,7 @@ const router = createBrowserRouter([
   {
     path: "/",
     element:<HomeLayout></HomeLayout>,
+    hydrateFallbackElement:<p>Loading</p>,
     children:[
           {
     path: "/",
@@ -54,6 +55,10 @@ const router = createBrowserRouter([
       {
         path: "/auth/login",
         element: <Login/>
+      },
+      {
+        path: "/auth/signup",
+        element: <Signup/>
       },
       {
         path: "/auth/Register",

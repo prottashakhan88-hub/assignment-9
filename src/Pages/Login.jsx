@@ -15,7 +15,7 @@ const Login = () => {
                 <div><a className="link link-hover">Forgot password?</a></div>
                  <button className="btn btn-neutral mt-4">Login</button>
                  <p className='font-semibold text-center pt-5'>Dont't Have An Account ?{""}
-                    <Link className='text-secondary' to="/auth/Register">Register</Link>
+                    <Link className='text-secondary' to="/auth/signup">Register</Link>
                  </p>
                 </fieldset>
               </div>

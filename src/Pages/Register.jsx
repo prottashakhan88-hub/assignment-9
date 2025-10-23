@@ -53,7 +53,7 @@ const Register = () => {
                  placeholder="Password" 
                  required
                  />
-                <div><a className="link link-hover">Forgot password?</a></div>
+            
                  <button type='submit' className="btn btn-neutral mt-4">Register</button>
                  <p className='font-semibold text-center pt-5'>Allready Have An Account ?{""}
                     <Link className='text-secondary' to="/auth/login">Login</Link>
