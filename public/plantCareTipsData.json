@@ -1,0 +1,28 @@
+{
+  "plantCareTips": [
+    {
+      "category": "Watering",
+      "tips": [
+        "Water most houseplants once a week, allowing the top inch of soil to dry out before watering again.",
+        "Use room-temperature water to avoid shocking plant roots.",
+        "Ensure pots have proper drainage to prevent root rot."
+      ]
+    },
+    {
+      "category": "Sunlight",
+      "tips": [
+        "Most indoor plants prefer bright, indirect sunlight for 4–6 hours a day.",
+        "Rotate plants every few weeks to promote even growth.",
+        "Avoid placing plants directly against cold windows or in direct harsh afternoon sun."
+      ]
+    },
+    {
+      "category": "Fertilizing",
+      "tips": [
+        "Feed plants once a month during the growing season (spring and summer).",
+        "Use a balanced, water-soluble fertilizer diluted to half strength.",
+        "Avoid fertilizing dormant plants during fall and winter."
+      ]
+    }
+  ]
+}

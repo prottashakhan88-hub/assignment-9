@@ -69,7 +69,7 @@ const Signup = () => {
             
                  <button type='submit' className="btn btn-neutral mt-4">Register</button>
                  <p className='font-semibold text-center pt-5'>Allready Have An Account ?{""}
-                    <Link className='text-secondary' to="/auth/login">Login</Link>
+                    <Link className='text-secondary' to="/auth/Register">Login</Link>
                  </p>
                 </fieldset>
               </form>

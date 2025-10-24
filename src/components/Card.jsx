@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router';
 
 const Card = ({plant}) => {
-    const {plantName, image, price, rating, providerName} = plant
+    const {plantName, image, price, rating, providerName,plantId } = plant
     return (
         <div className="card bg-base-100  shadow-sm gap-8">
   <figure className='h-50 overflow-hidden'>
@@ -17,7 +17,7 @@ const Card = ({plant}) => {
     <p className='font-bold'>${price}</p>
     <p className='font-bold'>{rating}</p>
     <div className="card-actions justify-end">
-      <Link to="/PlantDetails" className="btn btn-primary">Vewe Details</Link>
+      <Link to={`/Plants/${plantId}`} className="btn btn-outline">View Details</Link>
     </div>
   </div>
 </div>

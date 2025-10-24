@@ -8,6 +8,8 @@ import Signup from "../Pages/Signup";
 import Plants from "../Pages/Plants";
 import Registre from "../Pages/Register";
 import AuthLayout from "../Layouts/AuthLayout";
+import Categorys from "../components/Categorys";
+import PlantCareTips from "../components/PlantCareTips";
 
 const router = createBrowserRouter([
   {
@@ -28,7 +30,7 @@ const router = createBrowserRouter([
     element: <MyProfile/>,
   },
    {
-    path: "/PlantDetails",
+    path: "/Plants/plantId",
     element: <PlantDetails/>,
   },
   {
@@ -39,6 +41,14 @@ const router = createBrowserRouter([
   {
     path: "/Signup",
     element: <Signup/>,
+  },
+  {
+    path: "/categorys",
+    element: <Categorys/>,
+  },
+  {
+    path: "/PlantCareTip",
+    element: <PlantCareTips/>,
   },
   {
     path: "/*",
