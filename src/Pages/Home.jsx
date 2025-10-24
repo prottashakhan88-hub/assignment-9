@@ -1,6 +1,7 @@
 import React, { Suspense } from 'react';
 import Hero from '../components/Hero';
 import PlantsCard from '../components/PlantsCard';
+import PlantCareTips from '../components/PlantCareTips';
 
 
 const Home = () => {
@@ -14,6 +15,9 @@ const Home = () => {
                     <PlantsCard/>
             </section>
             </Suspense>
+               <section className='w-11/12 mx-auto py-5'>
+                <PlantCareTips/>
+              </section>
            
            
 

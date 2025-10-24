@@ -1,9 +1,65 @@
 import React from 'react';
 
 const MyProfile = () => {
+     const handleMyProfile = (e) =>{
+        e.preventDefault();
+        console.log(e.target);
+        const form = e.target;
+        const name = form.name.value;
+        const photo = form.photo.value;
+        const email = form.email.value;
+        const password = form.password.value;
+        console.log({name, photo, email, password});
+
+     };
     return (
-        <div>
-            <h1> My Profile </h1>
+          <div className='flex justify-center min-h-screen items-center'>
+             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
+                <h1 className='font-semibold text-2xl text-center'>My Profil</h1>
+              <form onSubmit={handleMyProfile }
+               className="card-body">
+               <fieldset className="fieldset">
+                <label className="label">name</label>
+                <input 
+                name="name"
+                type="text"
+                 className="input"
+                  placeholder="Name" 
+                  required
+                  />
+                 
+                <label className="label">Photo URL</label>
+                <input 
+                name="photo"
+                type="text"
+                 className="input"
+                  placeholder="Photo URL"
+                  required
+                   />
+                <label className="label">Email</label>
+                <input
+                 name="email"
+                 type="email" 
+                 className="input"
+                  placeholder="Email" 
+                  required
+                  />
+                 <label className="label">Password</label>
+                <input 
+                name="password"
+                type="password" 
+                className="input"
+                 placeholder="Password" 
+                 required
+                 />
+            
+                 <button type='submit' className="btn btn-neutral mt-4">Register</button>
+                 <p className='font-semibold text-center pt-5'>Allready Have An Account ?{""}
+                    <Link className='text-secondary' to="/auth/Signup">Signup</Link>
+                 </p>
+                </fieldset>
+              </form>
+            </div>
         </div>
     );
 };

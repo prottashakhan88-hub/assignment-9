@@ -1,6 +1,10 @@
 import React from 'react';
+import { useLoaderData, useParams } from 'react-router';
 
 const PlantDetails = () => {
+    const { id } = useParams();
+    const data = useLoaderData()
+    console.log(id, data)
     return (
         <div>
              <div className='flex justify-center min-h-screen items-center'>

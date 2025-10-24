@@ -30,8 +30,9 @@ const router = createBrowserRouter([
     element: <MyProfile/>,
   },
    {
-    path: "/Plants/plantId",
+    path: "/PlantsDetail/:id",
     element: <PlantDetails/>,
+    loader: () => fetch("../plantsData.json"),
   },
   {
     path: "/Login",
