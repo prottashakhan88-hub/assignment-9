@@ -6,7 +6,7 @@ import { AuthContext } from '../Provider/AuthProvider';
 const Navbar = () => {
   // const {user} = use (AuthContext)
     return (
-         <div className='navbar bg-base-100 shadow-sm'>
+         <div className='navbar'>
       <div className='navbar-start'>
         {/* {user && user.email} */}
         <div className='dropdown'>
@@ -38,7 +38,7 @@ const Navbar = () => {
               <NavLink to='/Plants'>Plants</NavLink>
             </li>
             <li>
-              <NavLink to='/MyProfile'> My Profile</NavLink>
+              <NavLink to='/My-Profile'> My Profile</NavLink>
             </li>
           </ul>
         </div>
@@ -55,16 +55,16 @@ const Navbar = () => {
             <NavLink to='/Plants'>Plants</NavLink>
           </li>
           <li className='font-bold text-2xl'>
-            <NavLink to='/ My Profile'> My Profile</NavLink>
+            <NavLink to='/My-Profile'> My Profile</NavLink>
           </li>
         </ul>
       </div>
-      <div className='navbar-end '>
-        <FaCircleUser />
-        <NavLink to='/auth/login' className='btn bg-green-600 font-bold text-xl'>
+      <div className='navbar-end gap-5'>
+        <FaCircleUser/>
+        <NavLink to='/auth/login' className='btn btn-outline font-bold text-xl'>
           Login
         </NavLink>
-        <NavLink to='/auth/Register' className='btn bg-blue-600 font-bold text-xl'>
+        <NavLink to='/auth/Register' className='btn btn-outline font-bold text-xl'>
           Register
         </NavLink>
       </div>

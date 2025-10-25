@@ -1,6 +1,7 @@
 import React, { use } from 'react';
 import { Link } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
+import { FcGoogle } from 'react-icons/fc';
 
 const Signup = () => {
   const {createUser, setUser} = use(AuthContext);
@@ -66,8 +67,8 @@ const Signup = () => {
                  placeholder="Password" 
                  required
                  />
-            
                  <button type='submit' className="btn btn-neutral mt-4">Register</button>
+                  <button className="btn btn-outline mt-4"><FcGoogle/>Login With Google</button>
                  <p className='font-semibold text-center pt-5'>Allready Have An Account ?{""}
                     <Link className='text-secondary' to="/auth/Register">Login</Link>
                  </p>
