@@ -10,12 +10,14 @@ import Registre from "../Pages/Register";
 import AuthLayout from "../Layouts/AuthLayout";
 import Categorys from "../components/Categorys";
 import PlantCareTips from "../components/PlantCareTips";
+import PrivatRoute from "../Provider/PrivatRoute";
+import Loading from "../Pages/Loading";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element:<HomeLayout></HomeLayout>,
-    hydrateFallbackElement:<p>Loading</p>,
+    hydrateFallbackElement: <Loading></Loading>,
     children:[
           {
     path: "/",
@@ -31,8 +33,11 @@ const router = createBrowserRouter([
   },
    {
     path: "/Plants-Detail/:id",
-    element: <PlantDetails/>,
+    element: <PrivatRoute>
+               <PlantDetails/>
+            </PrivatRoute>,
     loader: () => fetch("../plantsData.json"),
+    hydrateFallbackElement: <Loading></Loading>,
   },
   {
     path: "/Login",

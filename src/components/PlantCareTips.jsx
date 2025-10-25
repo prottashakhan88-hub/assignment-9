@@ -1,6 +1,7 @@
 import React from 'react';
 
 const PlantCareTips = ({category, tips}) => {
+  console.log(category)
     
   
     return (

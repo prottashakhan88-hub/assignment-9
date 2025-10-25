@@ -1,14 +1,21 @@
-import React, { use } from 'react';
+import React, { use, useState } from 'react';
 import { Link } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 
 const Register = () => {
-  const { createUser, setUser } = use(AuthContext);
+  const { createUser, setUser,  updateUser} = use(AuthContext);
+    const [passwordError, setPasswordError] = useState("")
     const handleRegister = (e) =>{
         e.preventDefault();
         console.log(e.target);
         const form = e.target;
         const name = form.name.value;
+        if(name.length < 5){
+          setPasswordError("Password should be more then 5 character");
+          return;
+        }else{
+          setPasswordError("")
+        }
         const photo = form.photo.value;
         const email = form.email.value;
         const password = form.password.value;
@@ -17,7 +24,15 @@ const Register = () => {
          .then((result) =>{
           const user = result.user;
           //  console.log(user);
-          setUser(user);
+           updateUser({ displayName: name, photoURL: photo })
+           .then(() => {
+            setUser({ ... user, displayName: name, photoURL: photo });
+           })
+           .catch((error) => {
+            console.log(error);
+            setUser(user);
+           })
+          
          })
          .catch((error) => {
           const errorCode = error.code;
@@ -68,6 +83,8 @@ const Register = () => {
                  placeholder="Password" 
                  required
                  />
+
+                 {passwordError && <p className='text-xs text-error'>{passwordError}</p>}
             
                  <button type='submit' className="btn btn-neutral mt-4">Register</button>
                  <p className='font-semibold text-center pt-5'>Allready Have An Account ?{""}

@@ -2,9 +2,9 @@ import React, {  useEffect, useState } from 'react';
 import PlantCareTips from './PlantCareTips';
 
 
- const categoryPromise = fetch("../plantCareTipsData.json")
- .then((res) => res.json());
- console.log(categoryPromise);
+//  const categoryPromise = fetch("../plantCareTipsData.json")
+//  .then((res) => res.json());
+//  console.log(categoryPromise);
 
 const Categorys = () => {
       const [ categorys, setCategorys ] = useState([]);
@@ -13,7 +13,8 @@ const Categorys = () => {
     fetch('/plantCareTipsData.json')
       .then(res => res.json())
       .then(data => {
-        setCategorys(data.plantCareTips || []);
+        console.log(data)
+        setCategorys(data || []);
       })
       .catch(err => console.error('Error loading data:', err));
   }, []);

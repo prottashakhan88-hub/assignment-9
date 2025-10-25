@@ -41,7 +41,7 @@ const Login = () => {
                  placeholder="Email" />
                  <label className="label">Password</label>
                 <input
-                name='Password'
+                name='password'
                  type="password"
                   className="input"
                    placeholder="Password" />

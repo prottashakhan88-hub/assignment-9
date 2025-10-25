@@ -4,11 +4,14 @@ import { Link, NavLink } from 'react-router';
 import { AuthContext } from '../Provider/AuthProvider';
 
 const Navbar = () => {
-  // const {user} = use (AuthContext)
+  //  const {user} = user(AuthContext)
     return (
          <div className='navbar'>
+          <div>
+           {/* { {user && user.email} } */}
+          </div>
       <div className='navbar-start'>
-        {/* {user && user.email} */}
+        
         <div className='dropdown'>
           <div tabIndex={0} role='button' className='btn btn-ghost lg:hidden'>
             <svg
