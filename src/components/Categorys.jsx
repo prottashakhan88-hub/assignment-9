@@ -2,9 +2,6 @@ import React, {  useEffect, useState } from 'react';
 import PlantCareTips from './PlantCareTips';
 
 
-//  const categoryPromise = fetch("../plantCareTipsData.json")
-//  .then((res) => res.json());
-//  console.log(categoryPromise);
 
 const Categorys = () => {
       const [ categorys, setCategorys ] = useState([]);

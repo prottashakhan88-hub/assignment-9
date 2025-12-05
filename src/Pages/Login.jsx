@@ -1,62 +1,93 @@
-import React, { use } from 'react';
-import { FcGoogle } from 'react-icons/fc';
-import { Link } from 'react-router';
-import { AuthContext } from '../Provider/AuthProvider';
+import { use } from "react";
+import { Link, useLocation, useNavigate } from "react-router";
 
+import { FaGoogle } from "react-icons/fa";
+import { AuthContext } from "../components/context/AuthContext";
 
 const Login = () => {
-    const { signIn } = use(AuthContext);
+  const { signInUser, signInWithGoogle } = use(AuthContext);
 
-    const handleLogin= (e) =>{
-        e.preventDefault();
-        console.log(e.target);
-        const form = e.target;
-        const email = form.email.value;
-        const password = form.password.value;
-        console.log({ email, password });
-        signIn(email, password)
-        .then((result) => {
-            const user = result.user;
-            console.log(user);
-        })
-        .catch((error) => {
-            const errorCode = error.code;
-            const errorMessage = error.message;
-           alert(errorCode, errorMessage);
+  const location = useLocation();
+  const navigate = useNavigate();
+  console.log(location);
 
-        })
-    };
-    return (
-        <div className='flex justify-center min-h-screen items-center'>
-             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
-                <h1 className='font-semibold text-2xl text-center'>Login your account</h1>
-              <div className="card-body">
-               <form onSubmit={handleLogin}>
-                   <fieldset className="fieldset">
-                <label className="label">Email</label>
-                <input 
-                name='email'
-                type="email"
-                 className="input" 
-                 placeholder="Email" />
-                 <label className="label">Password</label>
-                <input
-                name='password'
-                 type="password"
-                  className="input"
-                   placeholder="Password" />
-                <div><a className="link link-hover">Forgot password?</a></div>
-                 <button type='submit' className="btn btn-neutral mt-4">Login</button>
-                 <button className="btn btn-outline mt-4"><FcGoogle/>Login With Google</button>
-                 <p className='font-semibold text-center pt-5'>Dont't Have An Account ?{""}
-                    <Link className='text-secondary' to="/auth/signup">Signup</Link>
-                 </p>
-                </fieldset>
-               </form>
-              </div>
+  const handleLogIn = (event) => {
+    event.preventDefault();
+    const email = event.target.email.value;
+    const password = event.target.password.value;
+
+    console.log(email, password);
+    signInUser(email, password)
+      .then((result) => {
+        console.log(result.user);
+        event.target.reset();
+        navigate(location.state || "/");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
+
+  const handleGoogleSignIn = () => {
+    signInWithGoogle()
+      .then((result) => {
+        console.log(result.user);
+        navigate(location?.state || "/");
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
+
+  return (
+    <div className="card bg-base-100  w-full mx-auto max-w-sm shrink-0 shadow-2xl border border-gray-200">
+      <div className="card-body">
+        <h1 className="text-3xl font-bold text-center">Login</h1>
+        <form onSubmit={handleLogIn}>
+          <fieldset className="fieldset">
+   
+            <label className="label">Email</label>
+            <input
+              type="email"
+              name="email"
+              className="input rounded-full focus:border-0 focus:outline-gray-200"
+              placeholder="Email"
+            />
+
+            <label className="label">Password</label>
+            <input
+              type="password"
+              name="password"
+               className="input rounded-full focus:border-0 focus:outline-gray-200"
+              placeholder="Password"
+            />
+            <div>
+              <a className="link link-hover">Forgot password?</a>
             </div>
-        </div>
-    );
+            <button className="btn text-white mt-4 rounded-full bg-linear-to-r from-pink-500 to-red-600">
+              Login
+            </button>
+          </fieldset>
+        </form>
+
+        <button
+          onClick={handleGoogleSignIn}
+          className="btn bg-white rounded-full text-black border-[#e5e5e5]"
+        >
+          <FaGoogle />
+          Login with Google
+        </button>
+        <p className="text-center">
+          New to our website? Please  <Link
+            className="text-blue-500 hover:text-blue-800"
+            to="/auth/register"
+          >
+             Register
+          </Link>
+        </p>
+      </div>
+    </div>
+  );
 };
 
 export default Login;

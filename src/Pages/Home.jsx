@@ -3,9 +3,12 @@ import Hero from '../components/Hero';
 import PlantsCard from '../components/PlantsCard';
 import PlantCareTips from '../components/PlantCareTips';
 import Categorys from '../components/Categorys';
+import OurGreen from '../components/OurGreen';
+import { useLoaderData } from 'react-router';
 
 
 const Home = () => {
+    const experts = useLoaderData()
     return (
         <div>
             <section className='w-11/12 mx-auto py-5'>
@@ -18,6 +21,9 @@ const Home = () => {
             </Suspense>
                <section className='w-11/12 mx-auto py-5'>
                 <Categorys/>
+                <section className='w-11/12 mx-auto py-5'>
+                   <OurGreen experts={experts} ></OurGreen>
+                </section>
               </section>
            
            

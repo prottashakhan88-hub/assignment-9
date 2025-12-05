@@ -1,7 +1,8 @@
 import React, { use } from 'react';
 import { Link } from 'react-router';
-import { AuthContext } from '../Provider/AuthProvider';
+
 import { FcGoogle } from 'react-icons/fc';
+import { AuthContext } from '../components/context/AuthContext';
 
 const Signup = () => {
   const {createUser, setUser} = use(AuthContext);

@@ -16,78 +16,73 @@ import Loading from "../Pages/Loading";
 const router = createBrowserRouter([
   {
     path: "/",
-    element:<HomeLayout></HomeLayout>,
+    element: <HomeLayout></HomeLayout>,
     hydrateFallbackElement: <Loading></Loading>,
-    children:[
-          {
-    path: "/",
-    element: <Home/>,
-  },
-          {
-    path: "/Plants",
-    element: <Plants/>,
-  },
-   {
-    path: "/My-profile",
-    element: <MyProfile/>,
-  },
-   {
-    path: "/Plants-Detail/:id",
-    element: <PrivatRoute>
-               <PlantDetails/>
-            </PrivatRoute>,
-    loader: () => fetch("../plantsData.json"),
-    hydrateFallbackElement: <Loading></Loading>,
-  },
-  {
-    path: "/Login",
-    element: <Login/>,
-  },
-  
-  {
-    path: "/Signup",
-    element: <Signup/>,
-  },
-  {
-    path: "/categorys",
-    element: <Categorys/>,
-  },
-  {
-    path: "/PlantCareTip",
-    element: <PlantCareTips/>,
-  },
-  {
-    path: "/*",
-    element: <Error/>,
-    
-  },
-    ]
-  
+    children: [
+      {
+        path: "/",
+        element: <Home />,
+        loader: () => fetch("/ExpertsData.json"),
+      },
+      {
+        path: "/Plants",
+        element: <Plants />,
+      },
+      {
+        path: "/My-profile",
+        element: <MyProfile />,
+      },
+      {
+        path: "/Plants-Details/:id",
+        element: (
+          <PrivatRoute>
+            <PlantDetails />
+          </PrivatRoute>
+        ),
+        loader: () => fetch("../plantsData.json"),
+        hydrateFallbackElement: <Loading></Loading>,
+      },
+      {
+        path: "/Login",
+        element: <Login />,
+      },
+
+      {
+        path: "/Signup",
+        element: <Signup />,
+      },
+      {
+        path: "/categorys",
+        element: <Categorys />,
+      },
+      {
+        path: "/PlantCareTip",
+        element: <PlantCareTips />,
+      },
+      {
+        path: "/*",
+        element: <Error />,
+      },
+    ],
   },
   {
     path: "/auth",
-    element: <AuthLayout/>,
-    children:[
+    element: <AuthLayout />,
+    children: [
       {
         path: "/auth/login",
-        element: <Login/>
+        element: <Login />,
       },
       {
         path: "/auth/signup",
-        element: <Signup/>
+        element: <Signup />,
       },
       {
         path: "/auth/Register",
-        element: <Registre/>
+        element: <Registre />,
       },
-    ]
-  }
-  
- 
- 
-  
-  
+    ],
+  },
 ]);
 
-
-export default router
+export default router;

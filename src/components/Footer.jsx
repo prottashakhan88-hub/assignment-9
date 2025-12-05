@@ -9,7 +9,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-5 gap-8">
           <div>
             <h3 className="text-white font-semibold mb-2">
-              Green Nest
+             🍃 Green Nest
             </h3>
           </div>
           <div>

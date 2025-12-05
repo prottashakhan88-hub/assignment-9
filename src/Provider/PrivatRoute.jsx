@@ -1,7 +1,7 @@
 import React, { use } from 'react';
-import { AuthContext } from './AuthProvider';
 import { Navigate } from 'react-router';
 import Loading from '../Pages/Loading';
+import { AuthContext } from '../components/context/AuthContext';
 
 const PrivatRoute = ({children}) => {
     const { user, loading } = use(AuthContext);
