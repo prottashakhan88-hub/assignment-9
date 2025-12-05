@@ -9,14 +9,14 @@ const Login = () => {
 
   const location = useLocation();
   const navigate = useNavigate();
-  console.log(location);
+  // console.log(location);
 
   const handleLogIn = (event) => {
     event.preventDefault();
     const email = event.target.email.value;
     const password = event.target.password.value;
 
-    console.log(email, password);
+    // console.log(email, password);
     signInUser(email, password)
       .then((result) => {
         console.log(result.user);
@@ -45,7 +45,6 @@ const Login = () => {
         <h1 className="text-3xl font-bold text-center">Login</h1>
         <form onSubmit={handleLogIn}>
           <fieldset className="fieldset">
-   
             <label className="label">Email</label>
             <input
               type="email"
@@ -58,7 +57,7 @@ const Login = () => {
             <input
               type="password"
               name="password"
-               className="input rounded-full focus:border-0 focus:outline-gray-200"
+              className="input rounded-full focus:border-0 focus:outline-gray-200"
               placeholder="Password"
             />
             <div>
@@ -78,11 +77,12 @@ const Login = () => {
           Login with Google
         </button>
         <p className="text-center">
-          New to our website? Please  <Link
+          New to our website? Please{" "}
+          <Link
             className="text-blue-500 hover:text-blue-800"
             to="/auth/register"
           >
-             Register
+            Register
           </Link>
         </p>
       </div>

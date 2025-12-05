@@ -20,11 +20,9 @@ const Hero = () => {
       >
         <div>
           <img src="images.png" alt="" />
-          {/* <p className="legend">Legend 1</p> */}
         </div>
         <div>
           <img src="images.png" alt="" />
-          {/* <p className="legend">Legend 1</p> */}
         </div>
       </Carousel>
     </div>

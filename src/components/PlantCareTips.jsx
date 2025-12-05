@@ -1,7 +1,7 @@
 import React from "react";
 
 const PlantCareTips = ({ category, tips }) => {
-  console.log(category);
+  // console.log(category);
 
   return (
     <div className="p-5 bg-white rounded-xl shadow-md border border-green-100 hover:shadow-lg transition-all duration-300">
